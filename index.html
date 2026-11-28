@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <title>Ca Mau Tourism</title>
 
-<!--Embed your css here-->
+<link rel="stylesheet" href="css\styleindex.css">
 
 
 </head>
 
 <body>
 
-<div> <!--div contains all the web page content-->
+<div class="main-content"> <!--div contains all the web page content-->
 	
-	<div> <!--div contains header content-->
+	<div class="header-content"> <!--div contains header content-->
 
 		<div>
 			<a href="index.html"><img src="images/LogoCamau.PNG" alt="Mui Ca Mau"></a>
 		</div>
 
-		<div> 
+		<div class="menu"> 
 		  <ul>
 			<li><a href="#">Home</a></li>
 			<li><a href="#">About</a></li>
@@ -29,7 +29,7 @@
 		  </ul>  
 		</div>
 
-		<div>
+		<div class="search-tour">
 			<form>
 				<input type="text" placeholder="Search Tour">
 				<button type="submit">Search</button>
@@ -41,13 +41,13 @@
 	
 <!------------------------------------------------------------------------------------------------------------->
 
-	<div> <!--div containing content Ca Mau Cape-->
+	<div class="content"> <!--div containing content Ca Mau Cape-->
 
-		<div>
+		<div class="mcm">
 			<img src="images/muicamau.jpg" alt="Mui Ca Mau" />
 		</div>
 
-		<div>
+		<div class="content-text">
 
 			<h1>CA MAU CAPE TOUR 2 DAYS 2 NIGHTS DEPARTING AT NIGHT 3 STAR HOTEL</h1>
 
@@ -72,95 +72,102 @@
 	
 <!------------------------------------------------------------------------------------------------------------->
 
-	<div> <!--div containing the content Visit The Mangrove Forest-->
+	<div class="Mangrove-Forest"> <!--div containing the content Visit The Mangrove Forest-->
 
 		<h1>Visit The Mangrove Forest</h1>
 
-		<div>
-			<img src="images/mangrove.jpg" alt=" mangrove forest Ca mau" />
+		<div class="Mangrove-Forest-content">
+			<div>
+				<img src="images/mangrove.jpg" alt=" mangrove forest Ca mau" />
+			</div>
+
+			<div>
+				<p>
+					One of the experiences not to be missed when coming to Mui Ca Mau Tourist Area is visiting the mangrove forest. This is part of Mui Ca Mau National Park, which is recognized by UNESCO as a World Biosphere Reserve.
+				</p>
+
+				<p>
+					Stepping into the forest, you will be overwhelmed by the majestic natural scenery with towering mangrove, acacia, and parrot trees, the tree roots intertwined to create a green wall. The fresh, cool air, the chirping of birds, the rustling of leaves combined with the murmuring of the waves create a wonderful natural harmony.
+				</p>
+
+				<p>
+					You can choose to walk on the trails winding through the forest, or rent a boat to weave through small canals to explore deeper inside. Along the way, you will encounter wild animals such as monkeys, snakes, birds, crocodiles... living in the natural environment. Especially, if you come during the bird migration season, you will admire thousands of birds flying in the sky, creating an extremely impressive scene.
+				</p>
+			</div>
+
+			<div style="clear: both"></div>
 		</div>
-
-		<div>
-			<p>
-				One of the experiences not to be missed when coming to Mui Ca Mau Tourist Area is visiting the mangrove forest. This is part of Mui Ca Mau National Park, which is recognized by UNESCO as a World Biosphere Reserve.
-			</p>
-
-			<p>
-				Stepping into the forest, you will be overwhelmed by the majestic natural scenery with towering mangrove, acacia, and parrot trees, the tree roots intertwined to create a green wall. The fresh, cool air, the chirping of birds, the rustling of leaves combined with the murmuring of the waves create a wonderful natural harmony.
-			</p>
-
-			<p>
-				You can choose to walk on the trails winding through the forest, or rent a boat to weave through small canals to explore deeper inside. Along the way, you will encounter wild animals such as monkeys, snakes, birds, crocodiles... living in the natural environment. Especially, if you come during the bird migration season, you will admire thousands of birds flying in the sky, creating an extremely impressive scene.
-			</p>
-		</div>
-
-		<div style="clear: both"></div>
 
 	</div> <!-- Finish div containing the content Visit The Mangrove Forest-->
 	
 <!------------------------------------------------------------------------------------------------------------->
 
-	<div> <!--div contains the content Tour Registration Information-->
+	<div class="Tour-Registration"> <!--div contains the content Tour Registration Information-->
 
 		<h1>Tour Registration Information</h1>
 
-		<div>
-			<img src="images/Car.jpg" alt="Car Ca Mau" />
+		<div class="Tour-Registration-content">
+			<div>
+				<img src="images/Car.jpg" alt="Car Ca Mau" />
+			</div>
+
+			<div class="Tour-Registration-form"> <!--div containing tour registration form-->
+
+				<div>
+					<h2>--------- Choose your favorite tour ----------</h2>
+				</div>
+
+
+				<div class="Tour-Registration-form-content"> 
+					<div>
+						<label>Tour</label>
+						<select name="tour">
+
+								<option>TPHCM - Mui Ne</option>
+								<option>TPHCM - Vung Tau</option>
+								<option>TPHCM - Long Hai</option>
+								<option>TPHCM - Ho Tram</option>
+								<option>TPHCM - Da Lat</option>
+								<option>TPHCM - Bana Hill</option>
+								<option>TPHCM - Ca Mau</option>
+
+							</select>
+					</div>
+
+					<div>
+						<label>Number of people</label>
+						<input type="text" name="songuoi"/>
+					</div>
+
+					<div>
+						<label> Departure day</label>
+						<input type="text" name="ngaykh"/>
+					</div>
+
+					<div>
+						<label> End date </label>
+						<input type="text" name="ngaykt"/>
+					</div>
+
+					<div>
+						<label> FullName </label>
+						<input type="text" name="namekh"/>
+					</div>
+
+					<div>
+						<label> Phone </label>
+						<input type="text" name="phone"/>
+					</div>
+					
+					<div>
+						<p>Book Tour</p>
+					</div>
+				</div>
+
+			</div> <!-- Finish div containing tour registration form-->
+
+			<div style="clear: both"></div>
 		</div>
-
-		<div> <!--div containing tour registration form-->
-
-			<div>
-				<h2>--------- Choose your favorite tour ----------</h2>
-			</div>
-
-			<div>
-				<label>Tour</label>
-				<select name="tour">
-
-						<option>TPHCM - Mui Ne</option>
-						<option>TPHCM - Vung Tau</option>
-						<option>TPHCM - Long Hai</option>
-						<option>TPHCM - Ho Tram</option>
-						<option>TPHCM - Da Lat</option>
-						<option>TPHCM - Bana Hill</option>
-						<option>TPHCM - Ca Mau</option>
-
-					</select>
-			</div>
-
-			<div>
-				<label>Number of people</label>
-				<input type="text" name="songuoi"/>
-			</div>
-
-			<div>
-				<label> Departure day</label>
-				<input type="text" name="ngaykh"/>
-			</div>
-
-			<div>
-				<label> End date </label>
-				<input type="text" name="ngaykt"/>
-			</div>
-
-			<div>
-				<label> FullName </label>
-				<input type="text" name="namekh"/>
-			</div>
-
-			<div>
-				<label> Phone </label>
-				<input type="text" name="phone"/>
-			</div>
-			
-			<div>
-				<p>Book Tour</p>
-			</div>
-
-		</div> <!-- Finish div containing tour registration form-->
-
-		<div style="clear: both"></div>
 		
 	</div> <!-- Finish div contains the content Tour Registration Information-->
 
